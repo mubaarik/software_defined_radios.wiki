@@ -17,6 +17,7 @@ The clock recovery module implements the [Muller-Muller(MM) clock recovery algor
 - Read more about Quadrature modulation with regard to Minimum Shift Keying.
 #### Questions to answer
 - How and why is the FIR filter used?
+   - [FIR Filter](https://github.com/gnuradio/gnuradio/blob/master/gr-filter/lib/fir_filter.cc) 
 - Need solid understanding of how this actually works. Definitely must understand Muller-Muller algorithm.
 - Need solid understanding of the output of this module is.
 
