@@ -49,7 +49,7 @@ the argument of the resulting complex number:
 
 
 
-\f$y[n] = \mathrm{arg}\left(x[n] \, \bar x [n-1]\right)\f$.
+$y[n] = \mathrm{arg}\left(x[n] \, \bar x [n-1]\right)\f$
 
  Let \f$x\f$ be a complex sinusoid with amplitude \f$A>0\f$, (absolute)
 frequency \f$f\in\mathbb R\f$ and phase \f$\phi_0\in[0;2\pi]\f$ sampled at
