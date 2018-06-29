@@ -34,3 +34,13 @@ make(msg_queue_sptr target_queue) -> framer_sink_1_sptr
         Make a framer_sink_1 block.
         Args:
             target_queue : The message queue where frames go.
+
+## blocks_tagged_stream_to_pdu
+make(gr::blocks::pdu::vector_type type, std::string const & lengthtagname) -> tagged_stream_to_pdu_sptr
+        Turns received stream data and tags into PDUs and sends them through a message port.
+        The sent message is a PMT-pair (created by pmt::cons()). The first element is a dictionary containing all the tags. The second is a vector containing the actual data.
+        Constructor Specific Documentation:
+        Construct a tagged_stream_to_pdu block.
+        Args:
+            type : PDU type of pdu::vector_type
+            lengthtagname : The name of the tag that specifies how long the packet is.
