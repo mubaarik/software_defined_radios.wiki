@@ -46,3 +46,13 @@ Construct a tagged_stream_to_pdu block.
         Args:
             type : PDU type of pdu::vector_type
             lengthtagname : The name of the tag that specifies how long the packet is.
+
+## blocks_tagged_stream_align
+make(size_t itemsize, std::string const & lengthtagname) -> tagged_stream_align_sptr
+Align a stream to a tagged stream item.
+Takes an unaligned stream of tagged stream items and aligns to the first item
+        Constructor Specific Documentation:
+        Make a tagged stream align
+        Args:
+            itemsize : The size (in bytes) of the item datatype.
+            lengthtagname : Name of the TSB's length tag key.
