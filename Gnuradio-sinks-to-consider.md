@@ -56,3 +56,82 @@ Takes an unaligned stream of tagged stream items and aligns to the first item
         Args:
             itemsize : The size (in bytes) of the item datatype.
             lengthtagname : Name of the TSB's length tag key.
+
+
+## packed_to_unpacked_ss_make
+packed_to_unpacked_ss_make(unsigned int bits_per_chunk, gr::endianness_t endianness) -> packed_to_unpacked_ss_sptr
+    Convert a stream of packed bytes or shorts to stream of unpacked bytes or shorts.
+    input: stream of short; output: stream of short
+    This is the inverse of gr::blocks::unpacked_to_packed_XX.
+    The bits in the bytes or shorts input stream are grouped into chunks of  bits and each resulting chunk is written right- justified to the output stream of bytes or shorts. All b or 16 bits of the each input bytes or short are processed. The right thing is done if bits_per_chunk is not a power of two.
+    The combination of gr::blocks::packed_to_unpacked_XX_ followed by gr_chunks_to_symbols_Xf or gr_chunks_to_symbols_Xc handles the general case of mapping from a stream of bytes or shorts into arbitrary float or complex symbols.
+    Constructor Specific Documentation:
+
+    Args:
+        bits_per_chunk : 
+        endianness :
+
+## packed_to_unpacked_bb
+make(unsigned int bits_per_chunk, gr::endianness_t endianness) -> packed_to_unpacked_bb_sptr
+        Convert a stream of packed bytes or shorts to stream of unpacked bytes or shorts.
+        input: stream of unsigned char; output: stream of unsigned char
+        This is the inverse of gr::blocks::unpacked_to_packed_XX.
+        The bits in the bytes or shorts input stream are grouped into chunks of  bits and each resulting chunk is written right- justified to the output stream of bytes or shorts. All b or 16 bits of the each input bytes or short are processed. The right thing is done if bits_per_chunk is not a power of two.
+        The combination of gr::blocks::packed_to_unpacked_XX_ followed by gr_chunks_to_symbols_Xf or gr_chunks_to_symbols_Xc handles the general case of mapping from a stream of bytes or shorts into arbitrary float or complex symbols.
+        Constructor Specific Documentation:
+
+        Args:
+            bits_per_chunk : 
+            endianness :
+
+## packed_to_unpacked_ss
+make(unsigned int bits_per_chunk, gr::endianness_t endianness) -> packed_to_unpacked_ss_sptr
+        Convert a stream of packed bytes or shorts to stream of unpacked bytes or shorts.
+        input: stream of short; output: stream of short
+        This is the inverse of gr::blocks::unpacked_to_packed_XX.
+        The bits in the bytes or shorts input stream are grouped into chunks of  bits and each resulting chunk is written right- justified to the output stream of bytes or shorts. All b or 16 bits of the each input bytes or short are processed. The right thing is done if bits_per_chunk is not a power of two.
+        The combination of gr::blocks::packed_to_unpacked_XX_ followed by gr_chunks_to_symbols_Xf or gr_chunks_to_symbols_Xc handles the general case of mapping from a stream of bytes or shorts into arbitrary float or complex symbols.
+        Constructor Specific Documentation:
+
+        Args:
+            bits_per_chunk : 
+            endianness :
+
+## packed_to_unpacked_bb_make
+packed_to_unpacked_bb_make(unsigned int bits_per_chunk, gr::endianness_t endianness) -> packed_to_unpacked_bb_sptr
+    Convert a stream of packed bytes or shorts to stream of unpacked bytes or shorts.
+    input: stream of unsigned char; output: stream of unsigned char
+    This is the inverse of gr::blocks::unpacked_to_packed_XX.
+    The bits in the bytes or shorts input stream are grouped into chunks of  bits and each resulting chunk is written right- justified to the output stream of bytes or shorts. All b or 16 bits of the each input bytes or short are processed. The right thing is done if bits_per_chunk is not a power of two.
+    The combination of gr::blocks::packed_to_unpacked_XX_ followed by gr_chunks_to_symbols_Xf or gr_chunks_to_symbols_Xc handles the general case of mapping from a stream of bytes or shorts into arbitrary float or complex symbols.
+    Constructor Specific Documentation:
+
+    Args:
+        bits_per_chunk : 
+        endianness :
+
+## packed_to_unpacked_ii
+make(unsigned int bits_per_chunk, gr::endianness_t endianness) -> packed_to_unpacked_ii_sptr
+        Convert a stream of packed bytes or shorts to stream of unpacked bytes or shorts.
+        input: stream of int; output: stream of int
+        This is the inverse of gr::blocks::unpacked_to_packed_XX.
+        The bits in the bytes or shorts input stream are grouped into chunks of  bits and each resulting chunk is written right- justified to the output stream of bytes or shorts. All b or 16 bits of the each input bytes or short are processed. The right thing is done if bits_per_chunk is not a power of two.
+        The combination of gr::blocks::packed_to_unpacked_XX_ followed by gr_chunks_to_symbols_Xf or gr_chunks_to_symbols_Xc handles the general case of mapping from a stream of bytes or shorts into arbitrary float or complex symbols.
+        Constructor Specific Documentation:
+
+        Args:
+            bits_per_chunk : 
+            endianness :
+
+## packed_to_unpacked_ii_make
+packed_to_unpacked_ii_make(unsigned int bits_per_chunk, gr::endianness_t endianness) -> packed_to_unpacked_ii_sptr
+    Convert a stream of packed bytes or shorts to stream of unpacked bytes or shorts.
+    input: stream of int; output: stream of int
+    This is the inverse of gr::blocks::unpacked_to_packed_XX.
+    The bits in the bytes or shorts input stream are grouped into chunks of  bits and each resulting chunk is written right- justified to the output stream of bytes or shorts. All b or 16 bits of the each input bytes or short are processed. The right thing is done if bits_per_chunk is not a power of two.
+    The combination of gr::blocks::packed_to_unpacked_XX_ followed by gr_chunks_to_symbols_Xf or gr_chunks_to_symbols_Xc handles the general case of mapping from a stream of bytes or shorts into arbitrary float or complex symbols.
+    Constructor Specific Documentation:
+
+    Args:
+        bits_per_chunk : 
+        endianness :
